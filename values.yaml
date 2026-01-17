@@ -1,0 +1,5 @@
+config:
+  APP_ENV: production
+  LOG_LEVEL: info
+  FEATURE_FLAG: "true"
+  MAX_CONNECTIONS: "100"
